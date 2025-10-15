@@ -1,0 +1,10 @@
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\bin\Debug\EstructuraDinamicasG6.exe.config
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\bin\Debug\EstructuraDinamicasG6.exe
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\bin\Debug\EstructuraDinamicasG6.pdb
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.csproj.AssemblyReference.cache
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.frmPilagf.resources
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.Properties.Resources.resources
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.csproj.GenerateResource.cache
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.csproj.CoreCompileInputs.cache
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.exe
+C:\Users\Gean\Desktop\Estructuras\EstructuraDinamicasG6\EstructuraDinamicasG6\obj\Debug\EstructuraDinamicasG6.pdb

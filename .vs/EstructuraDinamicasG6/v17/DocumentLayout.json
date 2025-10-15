@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Gean\\Desktop\\Estructuras\\EstructuraDinamicasG6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{080F964C-A046-4EAA-AA2F-A4D24E1336E2}|EstructuraDinamicasG6\\EstructuraDinamicasG6.csproj|c:\\users\\gean\\desktop\\estructuras\\estructuradinamicasg6\\estructuradinamicasg6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{080F964C-A046-4EAA-AA2F-A4D24E1336E2}|EstructuraDinamicasG6\\EstructuraDinamicasG6.csproj|solutionrelative:estructuradinamicasg6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{080F964C-A046-4EAA-AA2F-A4D24E1336E2}|EstructuraDinamicasG6\\EstructuraDinamicasG6.csproj|c:\\users\\gean\\desktop\\estructuras\\estructuradinamicasg6\\estructuradinamicasg6\\frmpilagf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{080F964C-A046-4EAA-AA2F-A4D24E1336E2}|EstructuraDinamicasG6\\EstructuraDinamicasG6.csproj|solutionrelative:estructuradinamicasg6\\frmpilagf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,11 +31,11 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Gean\\Desktop\\Estructuras\\EstructuraDinamicasG6\\EstructuraDinamicasG6\\Form1.cs",
-              "RelativeDocumentMoniker": "EstructuraDinamicasG6\\Form1.cs",
-              "ToolTip": "C:\\Users\\Gean\\Desktop\\Estructuras\\EstructuraDinamicasG6\\EstructuraDinamicasG6\\Form1.cs [Dise\u00F1o]",
-              "RelativeToolTip": "EstructuraDinamicasG6\\Form1.cs [Dise\u00F1o]",
+              "Title": "frmPilagf.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Gean\\Desktop\\Estructuras\\EstructuraDinamicasG6\\EstructuraDinamicasG6\\frmPilagf.cs",
+              "RelativeDocumentMoniker": "EstructuraDinamicasG6\\frmPilagf.cs",
+              "ToolTip": "C:\\Users\\Gean\\Desktop\\Estructuras\\EstructuraDinamicasG6\\EstructuraDinamicasG6\\frmPilagf.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EstructuraDinamicasG6\\frmPilagf.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T15:38:37.818Z",
               "EditorCaption": " [Dise\u00F1o]"
