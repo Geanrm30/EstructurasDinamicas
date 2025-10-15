@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EstructuraDinamicasG6", "EstructuraDinamicasG6\EstructuraDinamicasG6.csproj", "{080F964C-A046-4EAA-AA2F-A4D24E1336E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{080F964C-A046-4EAA-AA2F-A4D24E1336E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{080F964C-A046-4EAA-AA2F-A4D24E1336E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{080F964C-A046-4EAA-AA2F-A4D24E1336E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{080F964C-A046-4EAA-AA2F-A4D24E1336E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C95BFB46-64CF-4D8E-9F63-044E2862B172}
+	EndGlobalSection
+EndGlobal
